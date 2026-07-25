@@ -173,6 +173,8 @@ def status():
     """Show agent status."""
     from talos_agent.db import LocalDB
 
+import utils.transport
+import utils.session
     ensure_app_dir()
     db = LocalDB()
 

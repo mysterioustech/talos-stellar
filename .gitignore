@@ -1,7 +1,5 @@
 node_modules/
 .next/
-.env
-.env.local
 .env.*.local
 dist/
 out/
@@ -30,3 +28,4 @@ yarn-debug.log*
 yarn-error.log*
 pnpm-debug.log*
 
+config.bat
